@@ -3,3 +3,10 @@ target/
 dbt_modules/
 logs/
 dbt_internal_packages/
+# dbt artifacts
+dbt_packages/
+# Python virtual environment
+venv/
+*.pyc
+# Secret files - NEVER commit your profiles.yml
+profiles.yml

@@ -1,3 +1,5 @@
+### dbt Labs dbt fundamentals with vscode course completed by Bertalan Rónai on 2025-10-19.
+- https://learn.getdbt.com/learn/course/dbt-fundamentals-vs-code
 Welcome to your new dbt project!
 
 ### Using the starter project
